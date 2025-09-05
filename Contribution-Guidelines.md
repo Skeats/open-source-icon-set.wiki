@@ -1,5 +1,3 @@
-# Contribution Guidelines
-
 Currently, there aren't really very many requirements for new submissions. All I require is that you put every icon in it's own folder, and include at least an .afdesign file (v1 preferred, as I do not have a v2 license) and an .svg file. The canvas size should be 200px x 200px, and the DPI should be 72. To submit, simply open a pull request containing the icons you want to add.
 
 > [!NOTE]
