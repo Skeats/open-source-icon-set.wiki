@@ -1,0 +1,1 @@
+If you would like to request features, changes, or new icons, you can do so through the [Issues](https://github.com/Skeats/open-source-icon-set/issues) tab.
